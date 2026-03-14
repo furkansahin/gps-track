@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gps-track"
+version = "0.1.0"
+description = "Extract GPS data from GoPro videos, draw circuits and calculate lap times"
+requires-python = ">=3.10"
+dependencies = [
+    "folium>=0.15",
+    "shapely>=2.0",
+    "numpy>=1.24",
+]
+
+[project.scripts]
+gps-track = "gps_track.cli:main"
