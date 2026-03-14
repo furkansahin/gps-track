@@ -8,6 +8,7 @@
 *.html
 *.json
 !gps_track/zandvoort_track.json
+!ios/GPSTrack/Resources/zandvoort_track.json
 
 # Python
 __pycache__/
@@ -21,6 +22,13 @@ build/
 
 # OS
 .DS_Store
+
+# Xcode
+ios/GPSTrack.xcodeproj/xcuserdata/
+ios/GPSTrack.xcodeproj/project.xcworkspace/xcuserdata/
+ios/*.xcworkspace/
+DerivedData/
+*.xcuserstate
 
 # Claude
 .claude/
